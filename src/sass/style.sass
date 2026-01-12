@@ -1,0 +1,1340 @@
+@charset "UTF-8"
+
+*
+  box-sizing: border-box
+  margin: 0
+  padding: 0
+
+body
+  display: flex
+  flex-direction: column
+  align-items: center
+  background: #fff
+  font-family: 'Inter', 'Arial', sans-serif
+  color: #0f0f0f
+
+a
+  color: inherit
+  text-decoration: none
+
+.header
+  width: 1440px
+  height: 119px
+  padding: 16px 71px
+  display: flex
+  flex-direction: column
+  justify-content: center
+  gap: 12px
+
+  &__inner
+    display: flex
+    align-items: center
+    width: 100%
+    gap: 40px
+
+  &__logo
+    display: inline-flex
+    align-items: center
+    height: 49px
+
+    img
+      display: block
+      height: 100%
+      width: auto
+
+  &__nav
+    display: flex
+    justify-content: center
+    align-items: center
+    gap: 40px
+    flex: 1
+    font-size: 20px
+    letter-spacing: 0.02em
+
+  &__link
+    transition: color 0.2s ease
+
+    &:hover
+      color: #4f4f4f
+
+  &__burger
+    display: none
+    flex-direction: column
+    justify-content: space-around
+    width: 30px
+    height: 30px
+    background: transparent
+    border: none
+    cursor: pointer
+    padding: 0
+    z-index: 10
+
+  &__burger-line
+    width: 100%
+    height: 3px
+    background: #0d0d0d
+    border-radius: 3px
+    transition: all 0.3s ease
+    transform-origin: center
+
+  &__meta
+    display: flex
+    align-items: center
+    gap: 12px
+    font-size: 20px
+    letter-spacing: 0.03em
+    margin-left: auto
+
+  &__label
+    color: #202020
+
+  &__divider
+    width: 1px
+    height: 20px
+    background: #2a2a2a
+    display: inline-block
+
+  &__time
+    font-family: 'Courier New', monospace
+    font-size: 19px
+    letter-spacing: 0.05em
+
+  &__cta
+    display: inline-flex
+    align-items: center
+    justify-content: center
+    min-width: 184px
+    height: 58px
+    padding: 0 28px
+    background: #0d0d0d
+    color: #fff
+    border-radius: 29px
+    font-size: 19px
+    letter-spacing: 0.04em
+    transition: background-color 0.2s ease, transform 0.2s ease
+
+    &:hover
+      background: #1f1f1f
+      transform: translateY(-1px)
+
+  &__underline
+    width: 100%
+    height: 1px
+    background: #1d1d1d
+
+.hero
+  width: 1439px
+  height: 476px
+  position: relative
+  display: flex
+  align-items: flex-start
+  background-image: url('../img/1 секция. (1).png')
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
+
+  &__content
+    padding-top: 63px
+    padding-left: 322px
+    padding-right: 669px
+    display: flex
+    flex-direction: column
+    gap: 20px
+
+  &__title
+    color: #fff
+    font-size: 43px
+    font-weight: 700
+    line-height: 1.2
+    text-transform: uppercase
+    letter-spacing: 0.02em
+
+  &__text
+    color: #fff
+    font-size: 18px
+    line-height: 1.5
+    letter-spacing: 0.01em
+
+.section-divider
+  width: 1292px
+  height: 1px
+  background: #1d1d1d
+  margin: 40px auto 0
+
+.about
+  width: 1440px
+  margin-top: 80px
+  background: #fff
+
+  &__inner
+    display: flex
+    padding-left: 222px
+    padding-right: 71px
+    gap: 149px
+    align-items: flex-start
+
+  &__text
+    max-width: 326px
+    max-height: 722px
+    text-align: center
+    font-size: 16px
+    line-height: 1.5
+    letter-spacing: 0.03em
+
+  &__quote
+    font-weight: 700
+    text-transform: uppercase
+    margin-bottom: 24px
+
+  &__paragraph
+    &:not(:last-child)
+      margin-bottom: 16px
+
+  &__media
+    display: flex
+    flex-direction: column
+    align-items: center
+    gap: 40px
+
+  &__image
+    display: block
+    max-width: 100%
+    height: auto
+
+  &__cta
+    display: inline-flex
+    align-items: center
+    justify-content: center
+    min-width: 184px
+    height: 58px
+    padding: 0 28px
+    background: #0d0d0d
+    color: #fff
+    border-radius: 29px
+    font-size: 19px
+    letter-spacing: 0.04em
+    text-decoration: none
+    transition: background-color 0.2s ease, transform 0.2s ease
+
+    &:hover
+      background: #1f1f1f
+      transform: translateY(-1px)
+
+.services
+  width: 1440px
+  padding: 108px 68px 0
+  background: #fff
+  display: flex
+  flex-direction: column
+  gap: 96px
+
+  &__row
+    display: flex
+    justify-content: space-between
+    align-items: flex-start
+    gap: 236px
+
+    &--reverse
+      flex-direction: row-reverse
+
+  &__media
+    flex: 0 0 auto
+    width: 379px
+    height: 253px
+
+  &__image
+    display: block
+    width: 100%
+    height: 100%
+    object-fit: cover
+
+  &__text
+    max-width: 360px
+
+  &__title
+    font-size: 24px
+    font-weight: 700
+    letter-spacing: 0.04em
+    text-transform: uppercase
+    margin-bottom: 16px
+
+  &__description
+    font-size: 16px
+    line-height: 1.5
+    letter-spacing: 0.03em
+
+.cta
+  width: 100%
+  align-self: stretch
+  height: 495px
+  background: #083662
+  color: #fff
+  display: flex
+  align-items: center
+  justify-content: center
+
+  &__inner
+    text-align: center
+    display: flex
+    flex-direction: column
+    align-items: center
+    gap: 24px
+    max-width: 1440px
+    margin: 0 auto
+
+  &__title
+    font-size: 32px
+    font-weight: 700
+    line-height: 1.4
+    letter-spacing: 0.06em
+    text-transform: uppercase
+
+  &__subtitle
+    font-size: 18px
+    line-height: 1.5
+
+  &__subtitle-small
+    font-size: 16px
+
+  &__label
+    margin-top: 8px
+    font-size: 16px
+    letter-spacing: 0.06em
+    text-transform: uppercase
+
+  &__controls
+    margin-top: 16px
+    display: flex
+    flex-direction: column
+    gap: 18px
+    align-items: center
+
+  &__input
+    width: 420px
+    height: 56px
+    border-radius: 28px
+    border: none
+    padding: 0 24px
+    font-size: 16px
+    font-family: inherit
+
+    &::placeholder
+      color: #8a8a8a
+
+  &__button
+    width: 420px
+    height: 56px
+    border-radius: 28px
+    border: none
+    background: #f5a623
+    color: #000
+    font-size: 18px
+    font-weight: 600
+    letter-spacing: 0.06em
+    text-transform: uppercase
+    cursor: pointer
+    transition: background 0.2s ease, transform 0.2s ease
+
+    &:hover
+      background: #ffb739
+      transform: translateY(-1px)
+
+.benefits
+  width: 1440px
+  margin-top: 58px
+  padding: 0 68px
+  background: #fff
+
+  &__inner
+    text-align: center
+
+  &__title
+    font-size: 32px
+    font-weight: 700
+    letter-spacing: 0.06em
+    text-transform: uppercase
+    margin-bottom: 58px
+
+  &__list
+    display: flex
+    justify-content: center
+    column-gap: 95px
+
+  &__item
+    max-width: 280px
+    display: flex
+    flex-direction: column
+    align-items: center
+    gap: 24px
+
+  &__icon
+    width: 72px
+    height: 72px
+    display: flex
+    align-items: center
+    justify-content: center
+
+    img
+      display: block
+      width: 100%
+      height: 100%
+      object-fit: contain
+
+  &__text
+    font-size: 16px
+    line-height: 1.5
+    letter-spacing: 0.03em
+    text-align: center
+
+.footer
+  width: 1440px
+  height: 259px
+  background: #fff
+  display: flex
+  align-items: center
+  justify-content: center
+  border-top: 1px solid #1d1d1d
+
+  &__inner
+    width: 100%
+    padding: 0 71px
+    display: flex
+    align-items: center
+    justify-content: space-between
+
+  &__address
+    display: flex
+    flex-direction: column
+    gap: 12px
+
+  &__label
+    font-size: 18px
+    font-weight: 700
+    letter-spacing: 0.02em
+    margin: 0
+
+  &__text
+    font-size: 16px
+    line-height: 1.5
+    letter-spacing: 0.03em
+    margin: 0
+
+  &__cta-wrapper
+    display: flex
+    align-items: center
+    justify-content: center
+
+  &__cta
+    display: inline-flex
+    align-items: center
+    justify-content: center
+    min-width: 184px
+    height: 58px
+    padding: 0 28px
+    background: #0d0d0d
+    color: #fff
+    border-radius: 29px
+    font-size: 19px
+    letter-spacing: 0.04em
+    text-decoration: none
+    transition: background-color 0.2s ease, transform 0.2s ease
+
+    &:hover
+      background: #1f1f1f
+      transform: translateY(-1px)
+
+  &__email
+    display: flex
+    flex-direction: column
+    gap: 12px
+    align-items: flex-end
+
+  &__link
+    font-size: 16px
+    line-height: 1.5
+    letter-spacing: 0.03em
+    color: inherit
+    text-decoration: none
+    transition: color 0.2s ease
+
+    &:hover
+      color: #4f4f4f
+
+.additional-services
+  width: 1440px
+  background: #fff
+  position: relative
+  padding: 80px 71px
+  overflow: hidden
+
+  &__inner
+    position: relative
+    z-index: 2
+
+  &__title
+    font-size: 48px
+    font-weight: 700
+    text-align: center
+    text-transform: uppercase
+    letter-spacing: 0.06em
+    margin-bottom: 40px
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1)
+
+  &__content
+    max-width: 800px
+    margin: 0 auto
+    text-align: center
+
+  &__text
+    font-size: 18px
+    line-height: 1.6
+    letter-spacing: 0.03em
+    text-align: center
+
+  &::before
+    content: ''
+    position: absolute
+    bottom: -50px
+    left: -50px
+    width: 300px
+    height: 300px
+    background: linear-gradient(135deg, rgba(100, 150, 255, 0.1) 0%, rgba(100, 150, 255, 0.05) 100%)
+    border-radius: 50%
+    opacity: 0.3
+    transform: rotate(-15deg)
+    z-index: 1
+    pointer-events: none
+    // Декоративный элемент - гаечный ключ (вставь свою иконку если нужно)
+
+  &::after
+    content: ''
+    position: absolute
+    top: -50px
+    right: -50px
+    width: 300px
+    height: 300px
+    background: linear-gradient(135deg, rgba(100, 150, 255, 0.1) 0%, rgba(100, 150, 255, 0.05) 100%)
+    border-radius: 50%
+    opacity: 0.3
+    transform: rotate(15deg)
+    z-index: 1
+    pointer-events: none
+    // Декоративный элемент - молоток (вставь свою иконку если нужно)
+
+.contacts-hero
+  width: 1440px
+  height: 504px
+  display: flex
+  align-items: center
+  justify-content: center
+  overflow: hidden
+
+  &__image-wrapper
+    width: 100%
+    height: 100%
+
+  &__image
+    display: block
+    width: 100%
+    height: 100%
+    object-fit: cover
+
+.projects-intro
+  width: 1438px
+  height: 322px
+  background: #fff
+  display: flex
+  align-items: center
+  justify-content: center
+
+  &__inner
+    display: flex
+    flex-direction: column
+    align-items: center
+    justify-content: center
+    gap: 24px
+    text-align: center
+    padding: 0 71px
+
+  &__title
+    font-size: 48px
+    font-weight: 700
+    letter-spacing: 0.02em
+    margin: 0
+    color: #0d0d0d
+
+  &__content
+    display: flex
+    flex-direction: column
+    gap: 12px
+    max-width: 900px
+
+  &__text
+    font-size: 18px
+    line-height: 1.5
+    letter-spacing: 0.01em
+    margin: 0
+    color: #0d0d0d
+
+  &__button
+    display: inline-flex
+    align-items: center
+    justify-content: center
+    min-width: 184px
+    height: 58px
+    padding: 0 28px
+    background: #0d0d0d
+    color: #fff
+    border-radius: 29px
+    font-size: 19px
+    letter-spacing: 0.02em
+    text-decoration: none
+    transition: background-color 0.2s ease, transform 0.2s ease
+    margin-top: 16px
+
+    &:hover
+      background: #1f1f1f
+      transform: translateY(-1px)
+
+.contact-form
+  width: 1440px
+  height: 819px
+  background: #1a3a5f
+  display: flex
+  align-items: center
+  justify-content: flex-start
+  padding: 80px 71px
+
+  &__inner
+    display: flex
+    flex-direction: column
+    align-items: flex-start
+    justify-content: center
+    gap: 32px
+    max-width: 600px
+    width: 100%
+
+  &__title
+    font-size: 48px
+    font-weight: 700
+    color: #fff
+    text-align: left
+    margin: 0
+
+  &__subtitle
+    font-size: 18px
+    color: #fff
+    text-align: left
+    line-height: 1.5
+    margin: 0
+
+  &__form
+    display: flex
+    flex-direction: column
+    gap: 20px
+    width: 100%
+
+  &__input,
+  &__textarea
+    width: 100%
+    padding: 16px 20px
+    background: #e8e8e8
+    border: none
+    border-radius: 8px
+    font-size: 16px
+    font-family: inherit
+    color: #333
+    box-sizing: border-box
+
+    &::placeholder
+      color: #666
+
+    &:focus
+      outline: none
+      background: #f0f0f0
+
+  &__textarea
+    resize: vertical
+    min-height: 120px
+
+  &__button
+    width: 100%
+    padding: 18px 32px
+    background: linear-gradient(135deg, #ff8c42 0%, #ffb347 100%)
+    color: #fff
+    border: none
+    border-radius: 29px
+    font-size: 19px
+    font-weight: 600
+    letter-spacing: 0.02em
+    cursor: pointer
+    transition: transform 0.2s ease, box-shadow 0.2s ease
+
+    &:hover
+      transform: translateY(-2px)
+      box-shadow: 0 4px 12px rgba(255, 140, 66, 0.4)
+
+    &:active
+      transform: translateY(0)
+
+.services-list
+  width: 1440px
+  background: #fff
+  padding: 80px 71px
+
+  &__inner
+    display: flex
+    gap: 60px
+    align-items: flex-start
+
+  &__column
+    flex: 1
+    display: flex
+    flex-direction: column
+    gap: 40px
+
+  &__item
+    display: flex
+    flex-direction: column
+    gap: 20px
+    align-items: center
+
+  &__media
+    margin: 0
+    width: 374px
+    height: 232px
+    flex-shrink: 0
+
+  &__image
+    display: block
+    width: 374px
+    height: 232px
+    object-fit: cover
+
+  &__title
+    font-size: 24px
+    font-weight: 700
+    letter-spacing: 0.04em
+    text-transform: uppercase
+    margin: 0
+    text-align: center
+
+  &__description
+    font-size: 16px
+    line-height: 1.5
+    letter-spacing: 0.03em
+    margin: 0
+    text-align: center
+
+// Планшет (768px - 1024px)
+@media screen and (max-width: 1024px)
+  .header
+    width: 100%
+    padding: 16px 40px
+
+    &__inner
+      gap: 20px
+      position: relative
+
+    &__burger
+      display: flex
+      order: 2
+      margin-left: auto
+
+      &--active
+        .header__burger-line
+          &:nth-child(1)
+            transform: rotate(45deg) translate(8px, 8px)
+
+          &:nth-child(2)
+            opacity: 0
+
+          &:nth-child(3)
+            transform: rotate(-45deg) translate(8px, -8px)
+
+    &__nav
+      display: none
+      position: absolute
+      top: 100%
+      left: 0
+      right: 0
+      background: #fff
+      flex-direction: column
+      padding: 20px
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1)
+      z-index: 100
+      order: 4
+      width: 100%
+      gap: 15px
+
+      &--open
+        display: flex
+
+    &__link
+      padding: 10px 0
+      border-bottom: 1px solid #e0e0e0
+
+      &:last-child
+        border-bottom: none
+
+    &__meta
+      font-size: 18px
+      order: 3
+      width: 100%
+      justify-content: center
+
+    &__cta
+      min-width: 160px
+      height: 50px
+      font-size: 17px
+      order: 1
+
+  .hero
+    width: 100%
+    height: auto
+    min-height: 400px
+
+    &__content
+      padding: 40px 40px 40px 40px
+
+    &__title
+      font-size: 36px
+
+    &__text
+      font-size: 16px
+
+  .section-divider
+    width: calc(100% - 80px)
+
+  .about
+    width: 100%
+    padding: 0 40px
+
+    &__inner
+      flex-direction: column
+      padding: 0
+      gap: 40px
+      align-items: center
+
+    &__text
+      max-width: 100%
+
+    &__media
+      display: flex
+      width: 100%
+      max-width: 400px
+
+    &__image
+      display: block
+      width: 100%
+      height: auto
+
+  .additional-services
+    width: 100%
+    padding: 60px 40px
+
+    &__title
+      font-size: 36px
+
+    &__text
+      font-size: 16px
+
+    &::before,
+    &::after
+      width: 200px
+      height: 200px
+
+  .contacts-hero
+    width: 100%
+    height: auto
+    min-height: 350px
+
+    &__image-wrapper
+      width: 100%
+      height: 100%
+
+    &__image
+      width: 100%
+      height: auto
+      min-height: 350px
+      object-fit: cover
+
+  .projects-intro
+    width: 100%
+    height: auto
+    min-height: auto
+    padding: 50px 0
+
+    &__inner
+      padding: 0 40px
+      gap: 20px
+
+    &__title
+      font-size: 36px
+      line-height: 1.2
+
+    &__text
+      font-size: 16px
+      line-height: 1.5
+
+    &__button
+      margin-top: 8px
+
+  .contact-form
+    width: 100%
+    height: auto
+    min-height: auto
+    padding: 60px 40px
+
+    &__inner
+      max-width: 100%
+      align-items: center
+      text-align: center
+
+    &__title
+      font-size: 36px
+      text-align: center
+
+    &__subtitle
+      font-size: 16px
+      text-align: center
+
+    &__form
+      max-width: 500px
+      margin: 0 auto
+
+  .services-list
+    width: 100%
+    padding: 60px 40px
+
+    &__inner
+      flex-direction: column
+      gap: 40px
+      align-items: center
+
+    &__column
+      gap: 30px
+      width: 100%
+      max-width: 600px
+
+    &__item
+      width: 100%
+
+    &__media
+      width: 100%
+      max-width: 374px
+      height: auto
+      margin: 0 auto
+
+    &__image
+      width: 100%
+      height: auto
+      max-width: 374px
+
+    &__title
+      font-size: 20px
+
+    &__description
+      font-size: 14px
+
+  .services
+    width: 100%
+    padding: 60px 40px 0
+
+    &__row
+      flex-direction: column
+      align-items: center
+      gap: 30px
+
+      &--reverse
+        flex-direction: column
+
+    &__media
+      width: 100%
+      max-width: 379px
+      display: flex
+
+    &__image
+      display: block
+      width: 100%
+      height: auto
+      object-fit: cover
+
+  .cta
+    width: 100%
+
+    &__inner
+      padding: 60px 40px
+
+    &__title
+      font-size: 32px
+
+    &__subtitle
+      font-size: 16px
+
+    &__input,
+    &__button
+      width: 100%
+      max-width: 420px
+
+  .benefits
+    width: 100%
+    padding: 0 40px
+
+    &__list
+      flex-direction: column
+      gap: 40px
+
+    &__item
+      max-width: 100%
+
+  .footer
+    width: 100%
+    height: auto
+    padding: 40px 0
+
+    &__inner
+      flex-direction: column
+      gap: 30px
+      padding: 0 40px
+      align-items: center
+
+    &__address,
+    &__email
+      align-items: center
+      text-align: center
+      width: 100%
+
+    &__cta-wrapper
+      width: 100%
+      display: flex
+      justify-content: center
+
+// Мобильный (до 767px)
+@media screen and (max-width: 767px)
+  .header
+    padding: 12px 20px
+    height: auto
+    min-height: 80px
+
+    &__inner
+      flex-wrap: wrap
+      gap: 15px
+      position: relative
+
+    &__logo
+      height: 40px
+
+    &__burger
+      display: flex
+      order: 2
+      margin-left: auto
+
+      &--active
+        .header__burger-line
+          &:nth-child(1)
+            transform: rotate(45deg) translate(8px, 8px)
+
+          &:nth-child(2)
+            opacity: 0
+
+          &:nth-child(3)
+            transform: rotate(-45deg) translate(8px, -8px)
+
+    &__nav
+      display: none
+      position: absolute
+      top: 100%
+      left: 0
+      right: 0
+      background: #fff
+      flex-direction: column
+      padding: 20px
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1)
+      z-index: 100
+      order: 4
+      width: 100%
+      gap: 15px
+
+      &--open
+        display: flex
+
+    &__link
+      padding: 10px 0
+      border-bottom: 1px solid #e0e0e0
+
+      &:last-child
+        border-bottom: none
+
+    &__meta
+      font-size: 16px
+      margin-left: 0
+      order: 3
+      width: 100%
+      justify-content: center
+
+    &__cta
+      min-width: 140px
+      height: 45px
+      font-size: 16px
+      padding: 0 20px
+      order: 1
+
+  .hero
+    min-height: 300px
+
+    &__content
+      padding: 30px 20px
+
+    &__title
+      font-size: 28px
+
+    &__text
+      font-size: 14px
+
+  .section-divider
+    width: calc(100% - 40px)
+
+  .about
+    margin-top: 40px
+    padding: 0 20px
+
+    &__inner
+      gap: 30px
+
+    &__text
+      font-size: 14px
+
+    &__media
+      display: flex
+      width: 100%
+      max-width: 100%
+
+    &__image
+      display: block
+      width: 100%
+      height: auto
+
+    &__cta
+      min-width: 160px
+      height: 50px
+      font-size: 17px
+
+  .additional-services
+    padding: 40px 20px
+
+    &__title
+      font-size: 28px
+      margin-bottom: 30px
+
+    &__text
+      font-size: 14px
+
+    &::before,
+    &::after
+      width: 150px
+      height: 150px
+      opacity: 0.2
+
+  .contacts-hero
+    width: 100%
+    height: auto
+    min-height: 200px
+
+    &__image-wrapper
+      width: 100%
+      height: 100%
+
+    &__image
+      width: 100%
+      height: auto
+      min-height: 200px
+      object-fit: cover
+
+  .projects-intro
+    width: 100%
+    height: auto
+    min-height: auto
+    padding: 30px 0
+
+    &__inner
+      padding: 0 20px
+      gap: 16px
+
+    &__title
+      font-size: 24px
+      line-height: 1.3
+
+    &__content
+      gap: 10px
+
+    &__text
+      font-size: 14px
+      line-height: 1.5
+
+    &__button
+      min-width: 160px
+      height: 48px
+      font-size: 16px
+      margin-top: 8px
+
+  .contact-form
+    width: 100%
+    height: auto
+    min-height: auto
+    padding: 40px 20px
+
+    &__inner
+      gap: 20px
+      max-width: 100%
+      align-items: center
+      text-align: center
+
+    &__title
+      font-size: 24px
+      text-align: center
+      line-height: 1.3
+
+    &__subtitle
+      font-size: 14px
+      text-align: center
+      line-height: 1.5
+
+    &__form
+      gap: 16px
+      width: 100%
+      max-width: 100%
+
+    &__input,
+    &__textarea
+      padding: 14px 16px
+      font-size: 14px
+      width: 100%
+
+    &__textarea
+      min-height: 100px
+
+    &__button
+      padding: 16px 24px
+      font-size: 16px
+      width: 100%
+
+  .services-list
+    padding: 40px 20px
+
+    &__inner
+      gap: 30px
+      align-items: center
+
+    &__column
+      gap: 25px
+      width: 100%
+
+    &__item
+      width: 100%
+
+    &__media
+      width: 100%
+      max-width: 374px
+      height: auto
+      margin: 0 auto
+
+    &__image
+      width: 100%
+      height: auto
+      max-width: 374px
+
+    &__title
+      font-size: 18px
+
+    &__description
+      font-size: 14px
+
+  .services
+    padding: 40px 20px 0
+    gap: 50px
+
+    &__row
+      gap: 20px
+
+    &__media
+      width: 100%
+      max-width: 100%
+      display: flex
+
+    &__image
+      display: block
+      width: 100%
+      height: auto
+      object-fit: cover
+
+    &__title
+      font-size: 20px
+
+    &__description
+      font-size: 14px
+
+  .cta
+    &__inner
+      padding: 40px 20px
+
+    &__title
+      font-size: 24px
+
+    &__subtitle
+      font-size: 14px
+
+    &__prompt
+      font-size: 16px
+
+    &__input,
+    &__button
+      height: 50px
+      font-size: 16px
+
+  .benefits
+    margin-top: 40px
+    padding: 0 20px
+
+    &__title
+      font-size: 24px
+      margin-bottom: 40px
+
+    &__list
+      gap: 30px
+
+    &__text
+      font-size: 14px
+
+  .footer
+    padding: 30px 0
+
+    &__inner
+      padding: 0 20px
+      gap: 25px
+      align-items: center
+
+    &__address,
+    &__email
+      align-items: center
+      text-align: center
+      width: 100%
+
+    &__label
+      font-size: 16px
+
+    &__text,
+    &__link
+      font-size: 14px
+
+    &__cta-wrapper
+      width: 100%
+      display: flex
+      justify-content: center
+
+    &__cta
+      min-width: 160px
+      height: 48px
+      font-size: 16px
+      width: 100%
+      max-width: 280px

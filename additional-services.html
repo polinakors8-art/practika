@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ай Юнион — Дополнительные услуги</title>
+  <link rel="stylesheet" href="src/css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <a class="header__logo" href="index.html">
+        <img src="src/img/photo_2025-07-01_19-54-44 1.png" alt="Ай Юнион логотип">
+      </a>
+
+      <button class="header__burger" id="burger-menu" aria-label="Открыть меню" aria-expanded="false">
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+      </button>
+
+      <nav class="header__nav" id="main-nav" aria-label="Основное меню">
+        <a class="header__link" href="index.html">Проекты</a>
+        <a class="header__link" href="additional-services.html">Строительство</a>
+        <a class="header__link" href="contacts.html">Контакты</a>
+      </nav>
+
+      <div class="header__meta" aria-label="График работы">
+        <span class="header__label">Ежедневно</span>
+        <span class="header__divider" aria-hidden="true"></span>
+        <span class="header__time">9:00 - 18:00</span>
+      </div>
+
+      <a class="header__cta" href="tel:+79999999999">Позвонить нам</a>
+    </div>
+    <div class="header__underline" aria-hidden="true"></div>
+  </header>
+
+  <section class="additional-services">
+    <div class="additional-services__inner">
+      <h1 class="additional-services__title">Дополнительные услуги</h1>
+      <div class="additional-services__content">
+        <p class="additional-services__text">
+          Кроме основных направлений, мы предоставляем целый ряд дополнительных услуг - от подготовки участка до доставки материалов и уборки территории. Всё для того, чтобы ваш проект продвигался быстрее и проще.
+        </p>
+      </div>
+    </div>
+    <div class="section-divider" aria-hidden="true"></div>
+  </section>
+
+  <section class="services-list">
+    <div class="services-list__inner">
+      <div class="services-list__column">
+        <div class="services-list__item">
+          <figure class="services-list__media">
+            <img class="services-list__image" src="src/img/бульдозееер 1.png" alt="Доставка строительных материалов">
+          </figure>
+          <h2 class="services-list__title">Доставка строительных материалов</h2>
+          <p class="services-list__description">
+            Привозим бетон, кирпич, металл и другие материалы на объект.
+          </p>
+        </div>
+
+        <div class="services-list__item">
+          <figure class="services-list__media">
+            <img class="services-list__image" src="src/img/щебень 1.png" alt="Дополнительное изображение">
+          </figure>
+        </div>
+      </div>
+
+      <div class="services-list__column">
+        <div class="services-list__item">
+          <h2 class="services-list__title">Подготовка площади (земляные работы)</h2>
+          <p class="services-list__description">
+            Планировка, выемка грунта, расчистка территории перед строительством.
+          </p>
+        </div>
+
+        <div class="services-list__item">
+          <figure class="services-list__media">
+            <img class="services-list__image" src="src/img/цемент 1.png" alt="Устройство временных дорог">
+          </figure>
+        </div>
+
+        <div class="services-list__item">
+          <h2 class="services-list__title">Устройство временных дорог / проездов</h2>
+          <p class="services-list__description">
+            Создаем подъезды и временные покрытия для строительной техники.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__address">
+        <h3 class="footer__label">Адрес:</h3>
+        <p class="footer__text">
+          Королёв, ул.Первомайская,<br>
+          д. 135,<br>
+          офис 2.2
+        </p>
+      </div>
+
+      <div class="footer__cta-wrapper">
+        <a class="footer__cta" href="tel:+79999999999">Позвонить нам</a>
+      </div>
+
+      <div class="footer__email">
+        <h3 class="footer__label">E-mail:</h3>
+        <a class="footer__link" href="mailto:info@ai-union.ru">info@ai-union.ru</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const burger = document.getElementById('burger-menu');
+    const nav = document.getElementById('main-nav');
+
+    burger.addEventListener('click', function() {
+      nav.classList.toggle('header__nav--open');
+      burger.classList.toggle('header__burger--active');
+      burger.setAttribute('aria-expanded', nav.classList.contains('header__nav--open'));
+    });
+  </script>
+</body>
+</html>
+

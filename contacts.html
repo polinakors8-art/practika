@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ай Юнион — Контакты</title>
+  <link rel="stylesheet" href="src/css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <a class="header__logo" href="index.html">
+        <img src="src/img/photo_2025-07-01_19-54-44 1.png" alt="Ай Юнион логотип">
+      </a>
+
+      <button class="header__burger" id="burger-menu" aria-label="Открыть меню" aria-expanded="false">
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+      </button>
+
+      <nav class="header__nav" id="main-nav" aria-label="Основное меню">
+        <a class="header__link" href="index.html">Проекты</a>
+        <a class="header__link" href="additional-services.html">Строительство</a>
+        <a class="header__link" href="contacts.html">Контакты</a>
+      </nav>
+
+      <div class="header__meta" aria-label="График работы">
+        <span class="header__label">Ежедневно</span>
+        <span class="header__divider" aria-hidden="true"></span>
+        <span class="header__time">9:00 - 18:00</span>
+      </div>
+
+      <a class="header__cta" href="tel:+79999999999">Позвонить нам</a>
+    </div>
+    <div class="header__underline" aria-hidden="true"></div>
+  </header>
+
+  <section class="contacts-hero">
+    <div class="contacts-hero__image-wrapper">
+      <img class="contacts-hero__image" src="src/img/Секция.png" alt="Контакты">
+    </div>
+  </section>
+
+  <section class="projects-intro">
+    <div class="projects-intro__inner">
+      <h1 class="projects-intro__title">Наши проекты</h1>
+      <div class="projects-intro__content">
+        <p class="projects-intro__text">
+          За плечами нашей команды - десятки объектов: от малоэтажных домов до инженерных сооружений.
+        </p>
+        <p class="projects-intro__text">
+          Мы не просто строим - мы создаем надёжную основу для жизни и работы.
+        </p>
+      </div>
+      <a class="projects-intro__button" href="index.html">Проекты</a>
+    </div>
+  </section>
+
+  <section class="contact-form">
+    <div class="contact-form__inner">
+      <h2 class="contact-form__title">Обсудим ваш проект?</h2>
+      <p class="contact-form__subtitle">
+        Бесплатная консультация без обязательств - просто расскажите, что нужно.
+      </p>
+      <form class="contact-form__form" action="#" method="post">
+        <input class="contact-form__input" type="text" name="name" placeholder="Имя" required>
+        <input class="contact-form__input" type="text" name="contact" placeholder="Телефон / почта" required>
+        <textarea class="contact-form__textarea" name="comment" placeholder="Комментарий / описание задачи" rows="4" required></textarea>
+        <button class="contact-form__button" type="submit">Оставить заявку</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__address">
+        <h3 class="footer__label">Адрес:</h3>
+        <p class="footer__text">
+          Королёв, ул.Первомайская,<br>
+          д. 135,<br>
+          офис 2.2
+        </p>
+      </div>
+
+      <div class="footer__cta-wrapper">
+        <a class="footer__cta" href="tel:+79999999999">Позвонить нам</a>
+      </div>
+
+      <div class="footer__email">
+        <h3 class="footer__label">E-mail:</h3>
+        <a class="footer__link" href="mailto:info@ai-union.ru">info@ai-union.ru</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const burger = document.getElementById('burger-menu');
+    const nav = document.getElementById('main-nav');
+
+    burger.addEventListener('click', function() {
+      nav.classList.toggle('header__nav--open');
+      burger.classList.toggle('header__burger--active');
+      burger.setAttribute('aria-expanded', nav.classList.contains('header__nav--open'));
+    });
+  </script>
+</body>
+</html>
+
